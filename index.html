@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty of Computing Maiden International Conference on Computing and Emerging Technology 2027</title>
+  <style>
+    /* General Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f4f4f9; color: #333; }
+
+    /* Header */
+    header { background: #0a2a43; color: #fff; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+    header .logo { font-size: 1.2rem; font-weight: bold; }
+    nav ul { list-style: none; display: flex; }
+    nav ul li { margin-left: 20px; }
+    nav ul li a { color: #fff; text-decoration: none; transition: color 0.3s; }
+    nav ul li a:hover { color: #ff9800; }
+
+    /* Banner */
+    .banner { background: linear-gradient(to right, #0a2a43, #1f4e79); color: #fff; text-align: center; padding: 60px 20px; }
+    .banner h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    .banner p { margin: 10px 0; }
+    .btn { display: inline-block; padding: 10px 20px; margin: 10px; border-radius: 5px; text-decoration: none; }
+    .btn-primary { background: #ff9800; color: #fff; }
+    .btn-secondary { background: #fff; color: #0a2a43; border: 1px solid #0a2a43; }
+    .btn:hover { opacity: 0.8; }
+
+    /* Sections */
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    section h2 { text-align: center; margin-bottom: 20px; color: #FF69B4; }
+    section h3 { text-align: center; margin-bottom: 20px; color: #FFD166; }  
+    section h4 { text-align: center; margin-bottom: 20px; color: #FF7F9C; }
+
+
+    /* Profiles */
+    .hosts, .speaker-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .profile, .speaker-card { background: #fff; padding: 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); width: 220px; }
+    .profile img, .speaker-card img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
+
+    /* Program */
+    #program ul { list-style: disc; padding-left: 40px; margin-bottom: 20px; }
+
+    /* Registration Form */
+    form { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    form label { display: block; margin: 10px 0 5px; }
+    form input, form select { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; }
+    form button { background: #ff9800; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+    form button:hover { background: #e68900; }
+
+    /* Contact */
+    #contact p { text-align: center; margin: 5px 0; }
+
+    /* Footer */
+    footer { background: #0a2a43; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
+    footer .social a { color: #ff9800; margin: 0 10px; text-decoration: none; }
+    footer .social a:hover { text-decoration: underline; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav ul { flex-direction: column; }
+      .hosts, .speaker-grid { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Faculty of Computing Maiden Conference 2027</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Homepage Banner -->
+  <section id="home" class="banner">
+    <h2>Theme: Artificial Intelligence and Emerging Computing Technologies for Sustainable Digital Transformation</h2>
+    <h3>Sub-Themes:</h3>
+    <ul>
+    <ul>Artificial Intelligence and Machine Learning</ul>
+    <ul>Agentic, Generative AI and Intelligent Systems</ul>
+    <ul>Cybersecurity and Digital Trust </ul>
+    <ul>Data Science and Big Data Analytics</ul>
+    <ul>Cloud, Edge and Distributed Computing</ul>
+    <ul>Internet of Things and Smart Technologies</ul>
+    <ul>Software Engineering and Digital Innovation</ul>
+    <ul>Blockchain and Quantum Computing </ul>
+    <ul>Health Informatics and Biomedical Computing</ul>
+    <ul>Digital Transformation and Sustainable Development</ul>
+    </ul>
+      
+    <h4>Date: March 8 -10, 2027 | Venue: Centre of Excellence (CBN), Abuja Campus, University of Port Harcourt</h4>
+
+    <a href="https://register.iftlab-practical.online/"class="btn btn-secondary">Register Now</a>
+    <a href="Conference poster.jpg" class="btn btn-secondary" download> Download Poster</a>
+    <a href="#program" class="btn btn-secondary">View Program</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About the Conference</h2>
+    <p>Join us for an inspiring event where academia meets industry to explore the latest advancements in computing and technology.</p>
+    <div class="hosts">
+      <div class="profile">
+        <img src="chiefhost.jpg" alt="Chief Host">
+        <h3>Prof. Princewill Chike</h3>
+        <p>Vice Chancellor, University of Port Harcourt (Chief Host)</p>
+      </div>
+      <div class="profile">
+        <img src="host.jpg" alt="Host">
+        <h3>Prof. C. Ugwu</h3>
+        <p>Dean, Faculty of Computing (Host)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Speakers -->
+  <section id="speakers">
+    <h2>Keynote Speakers</h2>
+    <div class="speaker-grid">
+      <div class="speaker-card">
+        <img src="speaker1.jpg" alt="Prof Olumide Babatope Longe">
+        <h3>Prof Olumide Babatope Longe</h3>
+        <p>Cybersecurity and Information Systems Expert</p>
+      </div>
+      <div class="speaker-card">
+        <img src="speaker2.jpg" alt="Prof. David Mensah">
+        <h3>Prof. David Mensah</h3>
+        <p>Cybersecurity Specialist</p>
+      </div>
+      <div class="speaker-card">
+        <img src="speaker3.jpg" alt="Dr. Anita Singh">
+        <h3>Dr. Anita Singh</h3>
+        <p>Data Science Innovator</p>
+      </div>
+      <div class="speaker-card">
+        <img src="speaker4.jpg" alt="John Peterson">
+        <h3>John Peterson</h3>
+        <p>IT & Innovation Strategist</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program -->
+  <section id="program">
+    <h2>Program Schedule</h2>
+    <ul>
+      <li>Day 1: Keynote Addresses, Workshops and paper presentations</li>
+      <li>Day 2: Panel Discussions, Networking, and paper presentations</li>
+      <li>Day 2: Panel Discussions, Networking, and paper presentations</li>
+    </ul>
+    <a href="program.pdf" class="btn btn-secondary">Download Full Program</a>
+    <a href="Conference Proceedings"class="btn btn-secondary">Download Conference Proceedings</a>
+    <a href="https://register.iftlab-practical.online/"class="btn btn-secondary">Register Now</a>
+  </section>
+
+  
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: icc.uniport@uniport.edu.ng</p>
+    <p>Phone: +234 803 673 1144</p>
+    <p>Venue: Centre of Excellence (CBN), Abuja Campus, University of Port Harcourt</p>
+  </section>
+
+  <!-- Footer -->
+  <footer
